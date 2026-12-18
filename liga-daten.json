@@ -10,20 +10,20 @@
  "players": {
   "P8M1hDW6slEmB5kgSP9dw6NhaBNnghiUGWqwcpoZrZc": {
    "name": "Ditschmann",
-   "elo": 1000,
-   "games": 0,
-   "wins": 0,
+   "elo": 1048,
+   "games": 1,
+   "wins": 1,
    "losses": 0,
-   "goals": 0,
+   "goals": 5,
    "pwSalt": "dcf30c7848f1feda8960116be4456b6d",
    "pwHash": "b08534794b6ae93ea9d8b493d7c6d50e4dfb29902b26fc0657934dfda120ad36"
   },
   "cjnukTCGAX6p1uCGMPxcM4-XZAR0fAPH3MP8vGJ95ck": {
    "name": "nigger",
-   "elo": 1000,
-   "games": 0,
+   "elo": 952,
+   "games": 1,
    "wins": 0,
-   "losses": 0,
+   "losses": 1,
    "goals": 0,
    "pwSalt": "12350f92211e65da089bbe319f8e685d",
    "pwHash": "ba9acc3a42cda2e54deec26a86c5cdb2b391b04cc6bf5ebf3fddf967a24a86d9"
@@ -34,7 +34,20 @@
  ],
  "teams": [],
  "fixtures": [],
- "history": [],
+ "history": [
+  {
+   "ts": 1797612307132,
+   "red": [
+    "P8M1hDW6slEmB5kgSP9dw6NhaBNnghiUGWqwcpoZrZc"
+   ],
+   "blue": [
+    "cjnukTCGAX6p1uCGMPxcM4-XZAR0fAPH3MP8vGJ95ck"
+   ],
+   "rs": 5,
+   "bs": 0,
+   "league": false
+  }
+ ],
  "nextTeamId": 1,
- "updatedAt": 1797612191661
+ "updatedAt": 1797612307132
 }
