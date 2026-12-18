@@ -18,10 +18,12 @@
    "pwHash": "d636be1760893e4c5a281d9541be2d1049be6f1c611ae79fee6dae64bfc5f573"
   }
  },
- "adminAuths": [],
+ "adminAuths": [
+  null
+ ],
  "teams": [],
  "fixtures": [],
  "history": [],
  "nextTeamId": 1,
- "updatedAt": 1797611029550
+ "updatedAt": 1797611052940
 }
