@@ -28,11 +28,12 @@
   }
  },
  "adminAuths": [
+  null,
   null
  ],
  "teams": [],
  "fixtures": [],
  "history": [],
  "nextTeamId": 1,
- "updatedAt": 1797611575809
+ "updatedAt": 1797611589663
 }
