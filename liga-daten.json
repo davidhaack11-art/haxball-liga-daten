@@ -4,10 +4,11 @@
   "rankedCasual": true,
   "dashEnabled": true,
   "kickDash": null,
-  "tapDash": true
+  "tapDash": true,
+  "autoVote": null
  },
  "players": {
-  "undefined": {
+  "P8M1hDW6slEmB5kgSP9dw6NhaBNnghiUGWqwcpoZrZc": {
    "name": "Ditschmann",
    "elo": 1000,
    "games": 0,
@@ -16,6 +17,14 @@
    "goals": 0,
    "pwSalt": "002592c25814eab33f4e341bcf6df990",
    "pwHash": "d636be1760893e4c5a281d9541be2d1049be6f1c611ae79fee6dae64bfc5f573"
+  },
+  "undefined": {
+   "name": "Ditschmann",
+   "elo": 1000,
+   "games": 0,
+   "wins": 0,
+   "losses": 0,
+   "goals": 0
   }
  },
  "adminAuths": [
@@ -25,5 +34,5 @@
  "fixtures": [],
  "history": [],
  "nextTeamId": 1,
- "updatedAt": 1797611052940
+ "updatedAt": 1797611575809
 }
