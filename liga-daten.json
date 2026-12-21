@@ -37,6 +37,16 @@
    "goals": 0,
    "pwSalt": "97e4ab5a520cdf87f377ce36f31b39a6",
    "pwHash": "a45e1b6c6ff76e5cd85d2005cf42059821549625e5de55bffb5ae8bdfb7d5d1a"
+  },
+  "_nZlc89TXq_ueFFb7qw1hXbV9RWGW7CQaTd_d8b_pwU": {
+   "name": "Tobi",
+   "elo": 1000,
+   "games": 0,
+   "wins": 0,
+   "losses": 0,
+   "goals": 0,
+   "pwSalt": "af58aa7950fc5cedc3fa138837ee189d",
+   "pwHash": "4d1f748869d035da0b0e69d48f7526377145036abd8e4561b47811d3d51995c3"
   }
  },
  "adminAuths": [
@@ -59,5 +69,5 @@
   }
  ],
  "nextTeamId": 1,
- "updatedAt": 1797875850095
+ "updatedAt": 1797875896271
 }
