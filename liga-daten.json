@@ -10,11 +10,11 @@
  "players": {
   "P8M1hDW6slEmB5kgSP9dw6NhaBNnghiUGWqwcpoZrZc": {
    "name": "Ditschmann",
-   "elo": 1048,
-   "games": 1,
-   "wins": 1,
+   "elo": 1089,
+   "games": 2,
+   "wins": 2,
    "losses": 0,
-   "goals": 5,
+   "goals": 8,
    "pwSalt": "dcf30c7848f1feda8960116be4456b6d",
    "pwHash": "b08534794b6ae93ea9d8b493d7c6d50e4dfb29902b26fc0657934dfda120ad36"
   },
@@ -30,10 +30,10 @@
   },
   "kub5tkvComlBfHvIDmFg6In6yNPhXTEcceBHaVbyKyA": {
    "name": "Kanje",
-   "elo": 1000,
-   "games": 0,
+   "elo": 959,
+   "games": 1,
    "wins": 0,
-   "losses": 0,
+   "losses": 1,
    "goals": 0,
    "pwSalt": "97e4ab5a520cdf87f377ce36f31b39a6",
    "pwHash": "a45e1b6c6ff76e5cd85d2005cf42059821549625e5de55bffb5ae8bdfb7d5d1a"
@@ -56,6 +56,18 @@
  "fixtures": [],
  "history": [
   {
+   "ts": 1797876184239,
+   "red": [
+    "kub5tkvComlBfHvIDmFg6In6yNPhXTEcceBHaVbyKyA"
+   ],
+   "blue": [
+    "P8M1hDW6slEmB5kgSP9dw6NhaBNnghiUGWqwcpoZrZc"
+   ],
+   "rs": 0,
+   "bs": 5,
+   "league": false
+  },
+  {
    "ts": 1797612307132,
    "red": [
     "P8M1hDW6slEmB5kgSP9dw6NhaBNnghiUGWqwcpoZrZc"
@@ -69,5 +81,5 @@
   }
  ],
  "nextTeamId": 1,
- "updatedAt": 1797876073057
+ "updatedAt": 1797876184239
 }
